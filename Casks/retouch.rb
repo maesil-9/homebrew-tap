@@ -1,6 +1,6 @@
 cask "retouch" do
-  version "1.0.6"
-  sha256 "7d576878cbd98492d1bd86edb9e295c7b98885a3e112b784ac29193cb981fd71"
+  version "1.0.7"
+  sha256 "4f7b7cb32f4385d972663e6f3e24dbb817180e22da24dcc3f6408753aa2f621a"
 
   url "https://github.com/maesil-9/retouch/releases/download/v#{version}/Retouch-#{version}.dmg"
   name "Retouch"
